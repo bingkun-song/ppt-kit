@@ -1,0 +1,4 @@
+interface:
+  display_name: "SJTU PPT Kit"
+  short_description: "Build SJTU-style Beamer PPTs from project results"
+  default_prompt: "Use $sjtu-ppt-kit to create a weekly group meeting deck from my project results."

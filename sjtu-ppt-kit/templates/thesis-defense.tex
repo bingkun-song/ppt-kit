@@ -1,0 +1,159 @@
+% !TeX program = xelatex
+% !TeX encoding = UTF-8
+% thesis-defense.tex — 答辩模板
+% 适用于：本科/硕士/博士毕业答辩
+
+\documentclass[
+    aspectratio=169,
+    fontset=windows,
+]{ctexbeamer}
+
+\mode<presentation>
+
+\usetheme[max,red,dark,shadow]{sjtubeamer}
+
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tikz}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+
+\graphicspath{{figures/}{results/}}
+
+% 仅保留页码，去掉导航超链接
+\setbeamertemplate{navigation symbols}{\insertframenumber/\inserttotalframenumber}
+
+\AtBeginSection[]{
+  \begin{frame}
+    \tableofcontents[currentsection,hideallsubsections]
+  \end{frame}
+}
+
+% 答辩信息 — 不建议用 \institute（会占用标题页空间）
+\title{论文标题}
+%\subtitle{副标题（可选）}
+\author{答辩人姓名}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\begin{frame}{汇报提纲}
+  \tableofcontents[hideallsubsections]
+\end{frame}
+
+% ══════════════════════════════════════
+\section{选题背景与意义}
+
+\begin{frame}{研究背景}
+  \begin{itemize}
+    \item 行业/领域背景
+    \item 现有问题/挑战
+    \item 研究意义与价值
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{国内外研究现状}
+  \begin{columns}[T]
+    \begin{column}{0.48\textwidth}
+      \textbf{国外研究}
+      \begin{itemize}
+        \item 研究方向一
+        \item 研究方向二
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \textbf{国内研究}
+      \begin{itemize}
+        \item 研究方向一
+        \item 研究方向二
+      \end{itemize}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ══════════════════════════════════════
+\section{研究内容与方法}
+
+\begin{frame}{研究内容}
+  \begin{block}{研究目标}
+    用一段话概括研究的核心目标。
+  \end{block}
+
+  \begin{enumerate}
+    \item 研究内容一
+    \item 研究内容二
+    \item 研究内容三
+  \end{enumerate}
+\end{frame}
+
+\begin{frame}{核心方法}
+  \begin{equation}
+    y = f(x; \theta)
+  \end{equation}
+
+  \begin{itemize}
+    \item 方法创新点一
+    \item 方法创新点二
+  \end{itemize}
+\end{frame}
+
+% ══════════════════════════════════════
+\section{实验与结果分析}
+
+\begin{frame}{主要结果}
+  \begin{table}
+    \centering
+    \begin{tabular}{lccc}
+      \toprule
+      \textbf{方法} & \textbf{指标 A} & \textbf{指标 B} & \textbf{指标 C} \\
+      \midrule
+      方法 1 & 82.1 & 75.3 & 78.2 \\
+      方法 2 & 84.5 & 77.1 & 80.1 \\
+      \textbf{本文方法} & \textbf{89.2} & \textbf{81.6} & \textbf{84.3} \\
+      \bottomrule
+    \end{tabular}
+  \end{table}
+\end{frame}
+
+\begin{frame}{可视化结果}
+  \begin{columns}[T]
+    \begin{column}{0.58\textwidth}
+      % \includegraphics[width=\textwidth]{defense-result.png}
+      \fbox{\parbox[c][0.42\textheight][c]{0.92\textwidth}{\centering 在 `results/` 中放入答辩要展示的核心图}}
+    \end{column}
+    \begin{column}{0.38\textwidth}
+      \begin{itemize}
+        \item 图想说明什么
+        \item 相比现有方法提升在哪里
+        \item 这个结果如何支持论文结论
+      \end{itemize}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ══════════════════════════════════════
+\section{总结与展望}
+
+\begin{frame}{论文总结}
+  \begin{enumerate}
+    \item 贡献一
+    \item 贡献二
+    \item 贡献三
+  \end{enumerate}
+\end{frame}
+
+\begin{frame}{不足与展望}
+  \begin{itemize}
+    \item 不足之处一
+    \item 不足之处二
+    \item 未来改进方向
+  \end{itemize}
+\end{frame}
+
+% 尾页：重复封面（不使用 \makebottom，避免中英文混用问题）
+\maketitle
+
+\end{document}

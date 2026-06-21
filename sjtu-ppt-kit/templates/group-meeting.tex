@@ -1,0 +1,104 @@
+% !TeX program = xelatex
+% !TeX encoding = UTF-8
+% group-meeting.tex — 组会进度汇报模板
+% 适用于：课题组周会/双周会进度汇报
+
+\documentclass[
+    aspectratio=169,
+    fontset=windows,
+]{ctexbeamer}
+
+\mode<presentation>
+
+\usetheme[min,blue,light,shadow]{sjtubeamer}
+
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{fontawesome5}
+
+\graphicspath{{figures/}{results/}}
+
+% 仅保留页码，去掉导航超链接
+\setbeamertemplate{navigation symbols}{\insertframenumber/\inserttotalframenumber}
+
+\AtBeginSection[]{
+  \begin{frame}
+    \tableofcontents[currentsection,hideallsubsections]
+  \end{frame}
+}
+
+% 汇报信息 — 不建议用 \institute（会占用标题页空间）
+\title{组会汇报}
+%\subtitle{进度汇报}
+\author{汇报人}
+
+\begin{document}
+
+\maketitle
+
+% ══════════════════════════════════════
+\section{本周工作}
+
+\begin{frame}{完成的工作}
+  \begin{itemize}
+    \item \textbf{任务一}: 完成情况描述
+    \item \textbf{任务二}: 完成情况描述
+    \item \textbf{任务三}: 完成情况描述
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{初步结果}
+  \begin{columns}[T]
+    \begin{column}{0.48\textwidth}
+      \textbf{结果}
+      % 把实验输出图放到 results/ 或 figures/ 后直接引用
+      % \includegraphics[width=\textwidth]{result.png}
+      结果图（待插入）
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \textbf{分析}
+      \begin{itemize}
+        \item 观察一
+        \item 观察二
+      \end{itemize}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ══════════════════════════════════════
+\section{遇到的问题}
+
+\begin{frame}{问题与困难}
+  \begin{alertblock}{问题一}
+    问题描述及已尝试的解决方法。
+  \end{alertblock}
+
+  \begin{alertblock}{问题二}
+    问题描述及需要的帮助。
+  \end{alertblock}
+\end{frame}
+
+% ══════════════════════════════════════
+\section{下周计划}
+
+\begin{frame}{下一步实验安排}
+  \begin{itemize}
+    \item 整理本周结果图，筛选 1--2 张最能支撑结论的图
+    \item 把对比实验图放入 `results/`
+    \item 需要示意图时放入 `figures/`
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{下周计划}
+  \begin{enumerate}
+    \item \textbf{优先级高}: 计划一
+    \item \textbf{优先级中}: 计划二
+    \item \textbf{优先级低}: 计划三
+  \end{enumerate}
+\end{frame}
+
+% 尾页：重复封面（不使用 \makebottom，避免中英文混用问题）
+\maketitle
+
+\end{document}
